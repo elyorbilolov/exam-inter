@@ -418,6 +418,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 readingFile = 'intermediate_reading.json';
                 grammarFile = 'intermediate_grammar.json';
                 levelTitle = 'English Exam (Intermediate)';
+            } else if (currentLevel === 'upper-intermediate') {
+                speakingFile = 'upper-intermediate_speaking.json';
+                writingFile = 'upper-intermediate_writing.json';
+                lessonFile = null;
+                readingFile = null;
+                grammarFile = null;
+                levelTitle = 'English Exam (Upper-Intermediate)';
             }
 
             document.querySelector('h1').textContent = levelTitle;
@@ -741,6 +748,27 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Weather & Seasons
         if (lower.includes('weather') || lower.includes('season') || lower.includes('summer') || lower.includes('winter') || lower.includes('rain') || lower.includes('climate')) return '☀️';
+
+        // Culture & Heritage
+        if (lower.includes('culture') || lower.includes('festival') || lower.includes('tradition') || lower.includes('heritage')) return '🌍';
+
+        // Family & Relatives
+        if (lower.includes('family') || lower.includes('parent') || lower.includes('relative') || lower.includes('sibling')) return '👨‍👩‍👧‍👦';
+
+        // Communication & Contact
+        if (lower.includes('communication') || lower.includes('letter') || lower.includes('contact') || lower.includes('text')) return '💬';
+
+        // Money & Finance & Investing
+        if (lower.includes('money') || lower.includes('save') || lower.includes('saving') || lower.includes('invest') || lower.includes('spend')) return '💰';
+
+        // Crime & Law & Security
+        if (lower.includes('crime') || lower.includes('punish') || lower.includes('law') || lower.includes('court') || lower.includes('police')) return '⚖️';
+
+        // Mind & Memory
+        if (lower.includes('mind') || lower.includes('memory') || lower.includes('brain') || lower.includes('remember')) return '🧠';
+
+        // Modern habits
+        if (lower.includes('habit') || lower.includes('screen') || lower.includes('modern')) return '📱';
 
         return '📝';
     }

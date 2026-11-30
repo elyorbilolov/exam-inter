@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>English Exam v10.0</title>
-    <link rel="stylesheet" href="style.css?v=v100">
+    <link rel="stylesheet" href="style.css?v=v107">
     <link rel="manifest" href="manifest.json">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <script>
@@ -14,10 +14,10 @@
             }
         } catch(e) {}
     </script>
-    <script src="security.js?v=v106"></script>
+    <script src="security.js?v=v107"></script>
     <script>
         if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('./sw.js?v=v106').then(reg => {
+            navigator.serviceWorker.register('./sw.js?v=v107').then(reg => {
                 reg.update();
             });
         }
@@ -98,6 +98,14 @@
                     </div>
                     <div class="level-arrow">→</div>
                 </button>
+                <button class="level-card-btn upper-intermediate" data-level="upper-intermediate">
+                    <div class="level-icon">⚡</div>
+                    <div class="level-info">
+                        <span class="level-name">Upper-Intermediate</span>
+                        <span class="level-desc">Upper-Intermediate daraja / B2 Level</span>
+                    </div>
+                    <div class="level-arrow">→</div>
+                </button>
             </div>
         </div>
 
@@ -144,7 +152,7 @@
         </div>
     </div>
 
-    <script src="auth.js?v=v106"></script>
-    <script src="script.js?v=v106"></script>
+    <script src="auth.js?v=v107"></script>
+    <script src="script.js?v=v107"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'exam-cache-v106';
+const CACHE_NAME = 'exam-cache-v107';
 const ASSETS = [
   './',
   './index.html',
@@ -17,7 +17,9 @@ const ASSETS = [
   './intermediate_speaking.json',
   './intermediate_writing.json',
   './intermediate_reading.json',
-  './intermediate_grammar.json'
+  './intermediate_grammar.json',
+  './upper-intermediate_speaking.json',
+  './upper-intermediate_writing.json'
 ];
 
 self.addEventListener('install', (event) => {
