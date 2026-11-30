@@ -1,5 +1,5 @@
 // =========================================================
-// DEVICE-BASED ACCESS CONTROL & ADMIN APPROVAL SYSTEM (v10.7)
+// DEVICE-BASED ACCESS CONTROL & ADMIN APPROVAL SYSTEM (v10.8)
 // Modern Glassmorphism Design & Anti-Alert-Loop Protection
 // =========================================================
 
