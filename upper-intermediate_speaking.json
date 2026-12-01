@@ -69,7 +69,7 @@
     "Sovollar": "4. Speak about the best invention for you.",
     "Sovollar (UZ)": "Siz uchun eng yaxshi ixtiro haqida gapirib bering.",
     "FullAnswer_EN": "For me, the smartphone is one of the best inventions. It helps me communicate, learn, and find my way around. I try to use it wisely so it does not take up all my free time.",
-    "FullAnswer_UZ": "Men uchun smartfon eng yaxshi ixtirolardan biridir. U muloqot qilish, o‘rganish va manzil topishda yordam beradi. Bo‘sh vaqtimning hammasini egallab olmasligi uchun undan me’yorida foydalanishga harakat qilaman."
+    "FullAnswer_UZ": "Men uchun smartfon eng yaxshi ixtirolardan biridir. U muloqot qilish, o‘rganish va manzil topishda yordam beradi. Bo‘sh vaqtimning hammasini egallab olmasligi uchun undan oqilona foydalanishga harakat qilaman."
   },
   {
     "Mavzular": "B",
@@ -78,7 +78,7 @@
     "Sovollar": "1. Why are you learning English?",
     "Sovollar (UZ)": "Nega ingliz tilini o‘rganyapsiz?",
     "FullAnswer_EN": "I am learning English because it can create more opportunities for me. It helps me understand useful information and communicate with people from other countries. I also enjoy making progress little by little.",
-    "FullAnswer_UZ": "Men ingliz tilini o‘rganyapman, chunki u menga ko‘proq imkoniyatlar yaratishi mumkin. Bu til foydali ma’lumotlarni tushunish va boshqa mamlakatlardagi odamlar bilan muloqot qilishga yordam beradi. Oz-ozdan rivojlanib borish menga yoqadi."
+    "FullAnswer_UZ": "Men ingliz tilini o‘rganyapman, chunki u menga ko‘proq imkoniyatlar yaratishi mumkin. Bu til foydali ma’lumotlarni tushunish va boshqa mamlakatlardagi odamlar bilan muloqot qilishga yordam beradi. Shuningdek, oz-ozdan rivojlanib borish menga yoqadi."
   },
   {
     "Mavzular": "B",
@@ -150,7 +150,7 @@
     "Sovollar": "1. Do you come from a large family?",
     "Sovollar (UZ)": "Siz katta oiladanmisiz?",
     "FullAnswer_EN": "I would say my family is quite large. We have several relatives who live nearby, so we often see one another. Family gatherings are usually warm and lively.",
-    "FullAnswer_UZ": "Oilamizni ancha katta desa bo‘ladi. Yaqin atrofda yashaydigan qarindoshlarimiz bor, shuning uchun tez-tez ko‘rishib turamiz. Oilaviy yig‘inlarimiz odatda iliq va gavjum o‘tadi."
+    "FullAnswer_UZ": "Oilamizni ancha katta desa bo‘ladi. Yaqin atrofda yashaydigan bir nechta qarindoshlarimiz bor, shuning uchun tez-tez ko‘rishib turamiz. Oilaviy yig‘inlarimiz odatda iliq va gavjum o‘tadi."
   },
   {
     "Mavzular": "C",
@@ -166,7 +166,7 @@
     "Mavzular nomi": "Family",
     "Qism": "Part 1",
     "Sovollar": "3. Whom are you close to in your family?",
-    "Sovollar (UZ)": "Oilangizda kimga yaqinroqsiz?",
+    "Sovollar (UZ)": "Oilangizda kimga yaqinsiz?",
     "FullAnswer_EN": "I am especially close to my mother. I can talk to her about both small worries and important decisions. She listens carefully and gives honest advice.",
     "FullAnswer_UZ": "Oilamda ayniqsa onamga yaqinman. U bilan mayda tashvishlarim va muhim qarorlarim haqida gaplasha olaman. U diqqat bilan tinglab, samimiy maslahat beradi."
   },
@@ -193,7 +193,7 @@
     "Mavzular nomi": "Family",
     "Qism": "Part 2",
     "Sovollar": "2. What is your biggest regret and why?",
-    "Sovollar (UZ)": "Eng katta afsuslanishingiz nima va nima uchun?",
+    "Sovollar (UZ)": "Eng katta afsusingiz nima va nima uchun?",
     "FullAnswer_EN": "One thing I regret is sometimes putting off important tasks. It can make me feel rushed later. Now I try to plan ahead and start with small steps.",
     "FullAnswer_UZ": "Ba’zan muhim ishlarni ortga surganimdan afsuslanaman. Keyin bu meni shoshilishga majbur qilishi mumkin. Endi oldindan rejalashtirib, ishni kichik qadamlardan boshlashga harakat qilaman."
   },
@@ -274,7 +274,7 @@
     "Mavzular nomi": "Modern habits",
     "Qism": "Part 2",
     "Sovollar": "3. Have you ever watched any TV series back-to-back?",
-    "Sovollar (UZ)": "Biror serialni ketma-ket ko‘p qismini tomosha qilganmisiz?",
+    "Sovollar (UZ)": "Biror serialning bir nechta qismini ketma-ket tomosha qilganmisiz?",
     "FullAnswer_EN": "Yes, I have watched several episodes of a series in one sitting. The story was interesting, so it was hard to stop. Now I try to set a limit and leave some episodes for another day.",
     "FullAnswer_UZ": "Ha, bir o‘tirishda serialning bir nechta qismini tomosha qilganman. Syujeti qiziq bo‘lgani uchun to‘xtash qiyin edi. Endi o‘zimga chegara qo‘yib, ayrim qismlarni keyingi kunga qoldirishga harakat qilaman."
   },
@@ -393,7 +393,7 @@
     "Sovollar": "4. Do you think it’s important to start saving money at a young age?",
     "Sovollar (UZ)": "Sizningcha, yoshligidan pul tejashni boshlash muhimmi?",
     "FullAnswer_EN": "Yes, I think it is important to start saving at a young age. It teaches people to plan and make careful choices. Even saving a little regularly can become a useful habit.",
-    "FullAnswer_UZ": "Ha, menimcha, yoshligidan pul tejashni boshlash muhim. Bu odamga reja qilish va puxta tanlovlar berishni o‘rgatadi. Oz miqdorda bo‘lsa ham muntazam tejash foydali odatga aylanishi mumkin."
+    "FullAnswer_UZ": "Ha, menimcha, yoshligidan pul tejashni boshlash muhim. Bu odamga reja qilish va puxta tanlov qilishni o‘rgatadi. Oz miqdorda bo‘lsa ham muntazam tejash foydali odatga aylanishi mumkin."
   },
   {
     "Mavzular": "F",
@@ -463,7 +463,7 @@
     "Mavzular nomi": "Crime and Punishment",
     "Qism": "Part 1",
     "Sovollar": "4. Have you ever broken a rule or law?",
-    "Sovollar (UZ)": "Hech qachon biror qoida yoki qonunni buzganmisiz?",
+    "Sovollar (UZ)": "Biror marta qoida yoki qonunni buzganmisiz?",
     "FullAnswer_EN": "I have probably broken a small rule by mistake, like being late or forgetting to follow a simple instruction. I have never wanted to cause harm. When I make a mistake, I try to accept responsibility and learn from it.",
     "FullAnswer_UZ": "Ehtimol, kechikish yoki oddiy ko‘rsatmani unutish kabi kichik qoidani bilmasdan buzganman. Hech qachon zarar yetkazishni istamaganman. Xato qilsam, mas’uliyatni tan olib, undan saboq olishga harakat qilaman."
   },
@@ -508,9 +508,9 @@
     "Mavzular nomi": "Feelings",
     "Qism": "Part 1",
     "Sovollar": "1. Are you a calm person or do you get emotional easily? Why?",
-    "Sovollar (UZ)": "Siz xotirjam odammisiz yoki tez hayajonlanasizmi? Nega?",
+    "Sovollar (UZ)": "Siz xotirjam odammisiz yoki tez hissiyotga berilasizmi? Nega?",
     "FullAnswer_EN": "I am usually quite calm, although I can feel emotional in stressful situations. I try to pause and think before I respond. This helps me avoid saying something I might regret.",
-    "FullAnswer_UZ": "Men odatda ancha xotirjamman, lekin stressli vaziyatlarda hayajonlanishim mumkin. Javob berishdan oldin to‘xtab, o‘ylashga harakat qilaman. Bu keyin afsuslanadigan gapni aytib yubormaslikka yordam beradi."
+    "FullAnswer_UZ": "Men odatda ancha xotirjamman, lekin stressli vaziyatlarda hissiyotga berilishim mumkin. Javob berishdan oldin to‘xtab, o‘ylashga harakat qilaman. Bu keyin afsuslanadigan gapni aytib yubormaslikka yordam beradi."
   },
   {
     "Mavzular": "H",
@@ -555,7 +555,7 @@
     "Sovollar": "2. Which qualities do you admire/respect in other people?",
     "Sovollar (UZ)": "Boshqa odamlardagi qaysi fazilatlarni qadrlaysiz?",
     "FullAnswer_EN": "I admire honesty, kindness, and responsibility. Honest people are easier to trust, while kind people make others feel welcome. I also respect those who keep their promises.",
-    "FullAnswer_UZ": "Men halollik, mehribonlik va mas’uliyatni qadrlayman. Halol odamlarga ishonish osonroq, mehribon insonlar esa boshqalarga o‘zini erkin his qildiradi. Va’dasida turadigan kishilarni ham hurmat qilaman."
+    "FullAnswer_UZ": "Men halollik, mehribonlik va mas’uliyatni qadrlayman. Halol odamlarga ishonish osonroq, mehribon insonlar esa boshqalarga o‘zini iliq kutib olingandek his qildiradi. Va’dasida turadigan kishilarni ham hurmat qilaman."
   },
   {
     "Mavzular": "H",
@@ -564,7 +564,7 @@
     "Sovollar": "3. How do you react when someone is rude to you?",
     "Sovollar (UZ)": "Kimdir sizga qo‘pol muomala qilsa, qanday munosabat bildirasiz?",
     "FullAnswer_EN": "I try to stay calm and not answer with the same rudeness. If possible, I explain politely that their words are upsetting. If the behaviour continues, I leave the conversation.",
-    "FullAnswer_UZ": "Kimdir qo‘pol muomala qilsa, xotirjam qolib, xuddi shunday javob bermaslikka harakat qilaman. Imkon bo‘lsa, uning gaplari menga yoqmaganini odob bilan tushuntiraman. Muomala davom etsa, suhbatni tark etaman."
+    "FullAnswer_UZ": "Kimdir qo‘pol muomala qilsa, xotirjam qolib, xuddi shunday javob bermaslikka harakat qilaman. Imkon bo‘lsa, uning gaplari menga yoqmaganini odob bilan tushuntiraman. Bunday xatti-harakat davom etsa, suhbatni tark etaman."
   },
   {
     "Mavzular": "H",
@@ -582,7 +582,7 @@
     "Sovollar": "1. Speak about your future plans.",
     "Sovollar (UZ)": "Kelajak rejalaringiz haqida gapirib bering.",
     "FullAnswer_EN": "I want to keep learning and become better at my work. I also hope to improve my English and take on new challenges. I know plans can change, so I am trying to stay flexible.",
-    "FullAnswer_UZ": "O‘rganishda davom etib, ishimda yanada mahoratli bo‘lishni istayman. Ingliz tilimni yaxshilab, yangi vazifalarni bajarishga ham umid qilaman. Rejalar o‘zgarishi mumkinligini bilaman, shuning uchun moslashuvchan bo‘lishga harakat qilaman."
+    "FullAnswer_UZ": "O‘rganishda davom etib, ishimda yanada mahoratli bo‘lishni istayman. Ingliz tilimni yaxshilab, yangi sinovlarni qabul qilishga ham umid qilaman. Rejalar o‘zgarishi mumkinligini bilaman, shuning uchun moslashuvchan bo‘lishga harakat qilaman."
   },
   {
     "Mavzular": "I",
@@ -652,9 +652,9 @@
     "Mavzular nomi": "Mind and Memory",
     "Qism": "Part 1",
     "Sovollar": "1. Do you have a good or bad memory?",
-    "Sovollar (UZ)": "Xotirangiz yaxshimi yoki unchalik emasmi?",
+    "Sovollar (UZ)": "Xotirangiz yaxshimi yoki yomonmi?",
     "FullAnswer_EN": "My memory is fairly good for ideas and things I find interesting. I sometimes forget small details if I am busy. Writing reminders on my phone helps me stay organised.",
-    "FullAnswer_UZ": "Qiziqarli mavzular va g‘oyalarni yaxshi eslab qolaman. Band bo‘lsam, ba’zan mayda tafsilotlarni unutib qo‘yaman. Telefonimga eslatma yozish tartibli bo‘lishimga yordam beradi."
+    "FullAnswer_UZ": "G‘oyalar va qiziqarli narsalar uchun xotiram ancha yaxshi. Band bo‘lsam, ba’zan mayda tafsilotlarni unutib qo‘yaman. Telefonimga eslatma yozish tartibli bo‘lishimga yordam beradi."
   },
   {
     "Mavzular": "J",
